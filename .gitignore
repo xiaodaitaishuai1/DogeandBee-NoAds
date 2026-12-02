@@ -1,0 +1,9 @@
+/.idea/
+/.signing/
+/.work/
+/.doge-build-*/
+/.p[0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f]/
+/apktool-project/build/
+/apktool-project/dist/
+__pycache__/
+*.pyc

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">狗狗与蜜蜂</string>
+    <string name="game_view_content_description">Game view</string>
+    <string name="no_thank_you">不，谢谢</string>
+    <string name="yes_i_agree">同意</string>
+</resources>
